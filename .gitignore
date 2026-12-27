@@ -1,0 +1,40 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary output
+*.log
+*.tmp
+.cache/
+
+# Deep learning experiments and model artifacts
+checkpoints/
+logs/
+runs/
+wandb/
+*.ckpt
+*.pt
+*.pth
+*.h5
