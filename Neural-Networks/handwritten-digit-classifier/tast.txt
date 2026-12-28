@@ -1,0 +1,26 @@
+Exercise: reading handwritten digits
+
+A postal service wants to read handwritten digits on envelopes. You’ll build a model that looks at a small image and predicts which digit, 0 to 9, it shows, using your own custom layer.
+
+The data is real and comes with scikit-learn:
+
+python
+from sklearn.datasets import load_digits
+
+data = load_digits()
+X = data.data      # 1797 images, each 8x8 pixels flattened to 64 values
+y = data.target    # digits 0 to 9
+
+Your tasks
+
+Split into training and test sets (80/20, stratified), then scale the pixels to run from 0 to 1. The raw values run from 0 to 16.
+Write a CustomDenseLayer that takes an activation argument, so it isn't always ReLU.
+Build a Sequential model: custom layer (128, ReLU) → Dropout → custom layer (10, softmax).
+Compile and train it, choosing the right loss for labels that are whole numbers.
+Evaluate on the test set and print the confusion matrix. Which two digits get mixed up most?
+Save a diagram of the model with plot_model.
+
+Target: at least 95% test accuracy.
+
+Watch out for this in your lab: 
+the solutions to Exercises 2 and 3 leave out the Softmax layer, but still use categorical_crossentropy. The output then isn't a set of probabilities, so training can go badly. Keep softmax when you do those exercises.
