@@ -53,7 +53,6 @@ I left out the `Dropout` layer at first. **Fix:** added `Dropout(0.2)` between t
 ### 4. The model was not learning
 Accuracy stayed at about 10%, the same as guessing among 10 digits. **Fix:** checked that the layer used `self.activation` instead of ReLU, then re-ran the class, model and training cells in order.
 
-**Lesson:** changing a class does not update a model that is already built.
 
 ### 5. Saving the model diagram
 `plot_model` failed even after installing `pydot`, because the Graphviz program was also needed. **Fix:** installed the Windows 64-bit [Graphviz](https://graphviz.org/download/) program, added it to the PATH and restarted Jupyter.
