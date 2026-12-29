@@ -1,0 +1,24 @@
+Exercise: sorting clothing images
+
+An online shop wants to automatically sort product photos into categories. You’ll build a model with your own custom layers that recognises 10 types of clothing, such as T-shirts, trousers, bags and sneakers.
+
+The dataset is Fashion-MNIST, which downloads through Keras the first time:
+
+python
+from tensorflow.keras.datasets import fashion_mnist
+
+(X_train, y_train), (X_test, y_test) = fashion_mnist.load_data()
+print(X_train.shape, X_test.shape)
+
+It has 70,000 images of 28×28 pixels, already split into training and test sets. That's about 39 times more images than the digits.
+
+Your tasks
+
+Flatten each image to one row of values and scale the pixels to 0–1. Raw values run from 0 to 255.
+Reuse your CustomDenseLayer.
+Build a model with two hidden custom layers, each followed by Dropout, and a softmax output.
+Train with EarlyStopping, using validation_split=0.2.
+Evaluate on the test set and print the classification report. Which item is hardest to recognise, and why might that be?
+Show 5 images the model got wrong, with the true and predicted names.
+
+Target: at least 87% test accuracy.
